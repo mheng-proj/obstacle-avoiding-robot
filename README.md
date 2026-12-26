@@ -48,6 +48,14 @@ Cause: My available power supply did not have the required connector.
 
 Solution: I used a power bank to supply power to the Arduino while carrying the robot.
 
+Problem 4: SG90 not working
+
+Issue: All my SG90s were at the state of glitching
+
+Cause: My SG90 motors were made of plastic gears
+
+Solution: I bought both MG90 and MG996R servo models to test which servo fits and is optional for my robot. I preferred MG90 due to the size of MG996R being too big
+
 # What I Learned
 
 I was able to understand how different components work together to make a self-moving robot. I also learned how to use sensors to detect obstacles and make the robot decide which direction to turn.
