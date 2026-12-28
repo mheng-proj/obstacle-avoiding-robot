@@ -9,7 +9,7 @@ This robot avoids obstacles in front of it by scanning left and right and repeat
 - stick
 - Breadboard
 - HC-SR04 Ultrasound sensor
-- SG90 Servo
+- SG90/MG90 Servo
 - TB6612FNG Motor Driver
 - 2 Yellow TT DC Motors
 - Wires to connect breadboard to Arduino
