@@ -64,7 +64,7 @@ Cause: My wheels are made of cardboard
 
 Solution: I thought of using rubber band but my wheel was too thin for that so I used glue gun on the wheel instead. It gripped the floor well and I thought of it because i saw the video of sharkwheel.
 
-#Experiment Analysis
+# Experiment Analysis
 
 1st Run: I realized that the object was too short so I replaced it with a higher object
 2nd Run: I noticed that it could just be in place after looking left-right continuously if it's facing something too close
