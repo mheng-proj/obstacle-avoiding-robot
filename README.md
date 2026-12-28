@@ -56,10 +56,17 @@ Cause: My SG90 motors were made of plastic gears
 
 Solution: I bought both MG90 and MG996R servo models to test which servo fits and is optional for my robot. I preferred MG90 due to the size of MG996R being too big
 
+Problem 5: Wheels no Grip
+
+Issue: My robot won't move forward
+
+Cause: My wheels are made of cardboard
+
+Solution: I thought of using rubber band but my wheel was too thin for that so I used glue gun on the wheel instead. It gripped the floor well and I thought of it because i saw the video of sharkwheel.
+
 # What I Learned
 
-I was able to understand how different components work together to make a self-moving robot. I also learned how to use sensors to detect obstacles and make the robot decide which direction to turn.
-I was also able to learn how to solve problems when working with limited materials and dealing with the robot's body and power supply.
+I was able to understand how different components work together to make a self-moving robot. I also learned how to use sensors to detect obstacles and make the robot decide which direction to turn. Wires can also be a problem in electronics so that's why it is important to have a multimeter (which I didn't have for this experiment) to detect whether the wire is usable or not. I also learned that some of my servo models was not working because of the wires that was attached to the 5V pin of the servo. I was also able to learn how to solve problems when working with limited materials and dealing with the robot's body and power supply.
 
 # Robot Body Setup Images
 It shows how I setup the Motors without using any glue gun and with simply 3 rubber bands. (Bottom side of the Car)
