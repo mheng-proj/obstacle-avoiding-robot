@@ -64,6 +64,17 @@ Cause: My wheels are made of cardboard
 
 Solution: I thought of using rubber band but my wheel was too thin for that so I used glue gun on the wheel instead. It gripped the floor well and I thought of it because i saw the video of sharkwheel.
 
+#Experiment Analysis
+
+1st Run: I realized that the object was too short so I replaced it with a higher object
+2nd Run: I noticed that it could just be in place after looking left-right continuously if it's facing something too close
+3rd Run: I needed to wiggle my power source (power bank) for the robot to keep moving.
+4th Run: Same as the 2nd run and driving wasn't really forward and straight it kept turning due to the uneven grip of both wheels.
+5th Run: Could be said the same as the 2nd and 4th run.
+6th Run: It was a very unusual run and it just stopped (I think it was starting to lose power).
+7th Run: It actually lost power after that like I couldn't run any more tests but for the first 10 seconds it was moving okay like how I wanted to move:
+Side Note: It was actually moving pretty well before I ran the experiments because I wanted to do System Testing including Regression Testing to see if it fully works. Although, it started to stop for no reason as the experiments continue as I noticed I had to wiggle the power source for it to move. It was probably due to the lack of power.
+
 # What I Learned
 
 I was able to understand how different components work together to make a self-moving robot. I also learned how to use sensors to detect obstacles and make the robot decide which direction to turn. Wires can also be a problem in electronics so that's why it is important to have a multimeter (which I didn't have for this experiment) to detect whether the wire is usable or not. I also learned that some of my servo models was not working because of the wires that was attached to the 5V pin of the servo. I was also able to learn how to solve problems when working with limited materials and dealing with the robot's body and power supply.
